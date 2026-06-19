@@ -83,21 +83,21 @@ The app is built on the **Next.js App Router** with **React 19**, styled with **
 
 ## Usage
 
-| Command         | Description                          |
-| --------------- | ------------------------------------ |
-| `npm run dev`   | Start the dev server with Turbopack  |
-| `npm run build` | Create a production build            |
-| `npm run start` | Run the production server            |
-| `npm run lint`  | Run ESLint                           |
+| Command         | Description                         |
+| --------------- | ----------------------------------- |
+| `npm run dev`   | Start the dev server with Turbopack |
+| `npm run build` | Create a production build           |
+| `npm run start` | Run the production server           |
+| `npm run lint`  | Run ESLint                          |
 
 ### App routes
 
-| Route                 | Description                              |
-| --------------------- | ---------------------------------------- |
-| `/`                   | Homepage — all published blog posts      |
-| `/post/[id]`          | Single post detail page                  |
-| `/dashboard`          | Your posts (requires authentication)     |
-| `/dashboard/create`   | Create a new blog post                   |
+| Route               | Description                          |
+| ------------------- | ------------------------------------ |
+| `/`                 | Homepage — all published blog posts  |
+| `/post/[id]`        | Single post detail page              |
+| `/dashboard`        | Your posts (requires authentication) |
+| `/dashboard/create` | Create a new blog post               |
 
 ### Creating a post
 
@@ -120,11 +120,7 @@ Please keep changes focused, follow the existing code style, and run `npm run li
 
 ## Live Demo
 
-> Replace the URL below with your deployed application once it is live.
-
-**[View Live Demo](https://your-demo-url.vercel.app)**
-
-You can deploy this project to [Vercel](https://vercel.com) or [Render](https://render.com). Remember to set all environment variables in your hosting provider's dashboard and run database migrations against your production PostgreSQL instance.
+**[View Live Demo](https://adhamzblog-33em.vercel.app/)**
 
 ## Contact Me
 
